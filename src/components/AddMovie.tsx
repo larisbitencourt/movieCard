@@ -29,18 +29,14 @@ class AddMovie extends React.Component<AddMovieProps, AddMovieState> {
     super(props);
     this.state = initialState;
   
-    // deveria ter o this.state {subtitle...title... } aqui com o inicial de cada chave, porém para ficar dinâmico fez ele na const initialState e atribuiu aqui, porque la no handleClick para resetar o botão precisaria colocar essas mesmas informações, sendo assim usa o initialState nas duas partes do código
   }
 
   handleChange = (
     event: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
   ) => {
-    const { name, value } = event.target; // o target que disparou o evento, input, textarea, select, o value é o conteudo atual do campo
+    const { name, value } = event.target; 
     this.setState({ [name]: name === "rating" ? Number(value) : value } as any);
-     // converte rating para number, o setState atualiza o estado do objeto
-     // [name] significa que a chave do objeto será o valor da variável name
-     // as any evita o erro de tipo porque o TS não consegue garantir o tipo com o [name] por ele ser dinâmico
-     // as any = "pode ser qualquer tipo"
+    
   };
 
   handleClick = (event: React.MouseEvent<HTMLButtonElement>) => {
@@ -138,16 +134,3 @@ class AddMovie extends React.Component<AddMovieProps, AddMovieState> {
 }
 
 export default AddMovie;
-
-// o construtor inicializa o estado
-
-// 2. Por que usamos o super(props)? Sua classe AddMovie estende (herda de) React.Component.
-// React.Component também tem seu próprio constructor e precisa ser inicializado.
-
-// Para isso, dentro do seu constructor, você chama o super(), que executa o construtor da classe pai.
-// Passar props para o super faz com que o React.Component possa acessar as props no seu componente, logo this.props estará disponível dentro do constructor.
-
-// Se não passar props para o super, você não poderá acessar this.props dentro do construtor (isso causaria erro).
-
-
-// this = o objeto que representa o componente atual.

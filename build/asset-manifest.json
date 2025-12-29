@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/movieCard/static/css/main.99413b42.chunk.css",
+    "main.js": "/movieCard/static/js/main.f8135ede.chunk.js",
+    "main.js.map": "/movieCard/static/js/main.f8135ede.chunk.js.map",
+    "runtime-main.js": "/movieCard/static/js/runtime-main.1a9ca871.js",
+    "runtime-main.js.map": "/movieCard/static/js/runtime-main.1a9ca871.js.map",
+    "static/js/2.8d2e59d9.chunk.js": "/movieCard/static/js/2.8d2e59d9.chunk.js",
+    "static/js/2.8d2e59d9.chunk.js.map": "/movieCard/static/js/2.8d2e59d9.chunk.js.map",
+    "index.html": "/movieCard/index.html",
+    "precache-manifest.0e852b20d2078cb3e3a022cd42871d40.js": "/movieCard/precache-manifest.0e852b20d2078cb3e3a022cd42871d40.js",
+    "service-worker.js": "/movieCard/service-worker.js",
+    "static/css/main.99413b42.chunk.css.map": "/movieCard/static/css/main.99413b42.chunk.css.map",
+    "static/js/2.8d2e59d9.chunk.js.LICENSE.txt": "/movieCard/static/js/2.8d2e59d9.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.1a9ca871.js",
+    "static/js/2.8d2e59d9.chunk.js",
+    "static/css/main.99413b42.chunk.css",
+    "static/js/main.f8135ede.chunk.js"
+  ]
+}
